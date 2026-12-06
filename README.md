@@ -322,7 +322,6 @@
 - [gregdavill/PD-sniffer](https://github.com/gregdavill/PD-sniffer) - USB PD sniffer
 - [edk2-porting/sdm845-drivers](https://github.com/edk2-porting/sdm845-drivers) - For development only! Not for end users
 - [wokwi/the-skull](https://github.com/wokwi/the-skull) - The Skull CTF, A mind-bending hardware puzzle in three acts
-- [Zenofex/SoC-BootROMs](https://github.com/Zenofex/SoC-BootROMs) - BootROM dumps from misc SoCs
 - [nccgroup/exploit_mitigations](https://github.com/nccgroup/exploit_mitigations) - Knowledge base of exploit mitigations available across numerous  operating systems, architectures and applications and versions.
 - [HackOvert/GhidraSnippets](https://github.com/HackOvert/GhidraSnippets) - Python snippets for Ghidra's Program and Decompiler APIs
 - [jhuangtw/xg2xg](https://github.com/jhuangtw/xg2xg) - by ex-googlers, for ex-googlers - a lookup table of similar tech & services
@@ -384,6 +383,7 @@
 - [mzakocs/qualcomm_baseband_scripts](https://github.com/mzakocs/qualcomm_baseband_scripts) - Collection of scripts for reversing Qualcomm Hexagon baseband / modem firmware
 - [opencve/opencve](https://github.com/opencve/opencve) - Vulnerability Intelligence Platform
 - [tenable/ghidra_tools](https://github.com/tenable/ghidra_tools) - A collection of Ghidra scripts, including the GPT-3 powered code analyser and annotator, G-3PO.
+- [Zenofex/SoC-BootROMs](https://github.com/Zenofex/SoC-BootROMs) - BootROM dumps from misc SoCs
 - [un1fuzz/scudo_research](https://github.com/un1fuzz/scudo_research) - Scudo useful files
 - [Tomiwa-Ot/SM-A217F_forensics](https://github.com/Tomiwa-Ot/SM-A217F_forensics) - Samsung modem commands over USB serial connection and secret dialer codes extracted from system packages
 - [JohnDMcMaster/usbrply](https://github.com/JohnDMcMaster/usbrply) - Replay USB messages from Wireshark (.cap) files
