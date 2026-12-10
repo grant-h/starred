@@ -53,6 +53,7 @@
 
 ## C 
 
+- [V4bel/UAR](https://github.com/V4bel/UAR) - 
 - [h0m3us3r/w1700k-sdr](https://github.com/h0m3us3r/w1700k-sdr) - 
 - [gnustep/libobjc2](https://github.com/gnustep/libobjc2) - Objective-C runtime library intended for use with Clang.
 - [xoreaxeaxeax/asm-hall-of-shame](https://github.com/xoreaxeaxeax/asm-hall-of-shame) - Racing to the bottom of CPU performance
