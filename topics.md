@@ -534,7 +534,7 @@
 - [OpenXiangShan/XiangShan](https://github.com/OpenXiangShan/XiangShan) - Open-source high-performance RISC-V processor
 - [Mord3rca/gamma-launcher](https://github.com/Mord3rca/gamma-launcher) - Just another Launcher to setup S.T.A.L.K.E.R.: G.A.M.M.A.
 - [stalker-tools/tools](https://github.com/stalker-tools/tools) - Stalker xray game engine tools
-- [n132/ARVO-Meta](https://github.com/n132/ARVO-Meta) - 
+- [n132/ARVO-Meta](https://github.com/n132/ARVO-Meta) - ARVO: an Atlas of Reproducible Vulnerabilities in Open source software
 - [mdowd79/presentations](https://github.com/mdowd79/presentations) - 
 - [hgarrereyn/dicectf22-taxes](https://github.com/hgarrereyn/dicectf22-taxes) - python to tax form compiler
 - [open-telemetry/opentelemetry-ebpf-profiler](https://github.com/open-telemetry/opentelemetry-ebpf-profiler) - The production-scale datacenter profiler (C/C++, Go, Rust, Python, Java, NodeJS, .NET, PHP, Ruby, Perl, ...)
