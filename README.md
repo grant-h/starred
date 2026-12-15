@@ -317,7 +317,7 @@
 - [mattetti/SerumWavetables](https://github.com/mattetti/SerumWavetables) - Backup of wavetables for the popular virtual synth Xfer Serum
 - [zenfyrdev/bootloader-unlock-wall-of-shame](https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame) - Keeping track of companies that "care about your data 🥺"
 - [xdaGari/tadiphone-buildprop-archive](https://github.com/xdaGari/tadiphone-buildprop-archive) - build.prop collection from dumps.tadiphone.dev/dumps
-- [n132/ARVO-Meta](https://github.com/n132/ARVO-Meta) - 
+- [n132/ARVO-Meta](https://github.com/n132/ARVO-Meta) - ARVO: an Atlas of Reproducible Vulnerabilities in Open source software
 - [mdowd79/presentations](https://github.com/mdowd79/presentations) - 
 - [DumprX/DumprX-CI-Bot](https://github.com/DumprX/DumprX-CI-Bot) - Dump Android ROMs/Firmwares via a PR, for free!
 - [gregdavill/PD-sniffer](https://github.com/gregdavill/PD-sniffer) - USB PD sniffer
