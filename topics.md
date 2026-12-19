@@ -486,6 +486,8 @@
 
 ## others 
 
+- [reveny/Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator) - A emulator that runs the samsung stock firmware of a phone without rom modifications.
+- [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) - LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 - [V4bel/UAR](https://github.com/V4bel/UAR) - 
 - [Gabriel2392/SVE-2026-3546](https://github.com/Gabriel2392/SVE-2026-3546) - 
 - [h0m3us3r/w1700k-sdr](https://github.com/h0m3us3r/w1700k-sdr) - 
