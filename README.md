@@ -468,6 +468,7 @@
 
 ## Rust 
 
+- [stencil-hq/tern](https://github.com/stencil-hq/tern) - ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 - [Gabriel2392/SVE-2026-3546](https://github.com/Gabriel2392/SVE-2026-3546) - 
 - [truce-audio/truce](https://github.com/truce-audio/truce) - Cross-platform audio and MIDI plugin development framework in Rust
 - [steelbrain/metal2vulkan](https://github.com/steelbrain/metal2vulkan) - Translate Metal shaders to Vulkan, also a Metal Device API backed by Vulkan
