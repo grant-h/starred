@@ -294,6 +294,7 @@
 
 ## LLVM 
 
+- [steelbrain/metal2vulkan](https://github.com/steelbrain/metal2vulkan) - Translate Metal shaders to Vulkan, also a Metal Device API backed by Vulkan
 - [JonathanSalwan/Tigress_protection](https://github.com/JonathanSalwan/Tigress_protection) - Playing with the Tigress software protection. Break some of its protections and solve their reverse engineering challenges. Automatic deobfuscation using symbolic execution, taint analysis and LLVM.
 
 ## Lua 
@@ -471,7 +472,6 @@
 - [stencil-hq/tern](https://github.com/stencil-hq/tern) - ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 - [Gabriel2392/SVE-2026-3546](https://github.com/Gabriel2392/SVE-2026-3546) - 
 - [truce-audio/truce](https://github.com/truce-audio/truce) - Cross-platform audio and MIDI plugin development framework in Rust
-- [steelbrain/metal2vulkan](https://github.com/steelbrain/metal2vulkan) - Translate Metal shaders to Vulkan, also a Metal Device API backed by Vulkan
 - [microsoft/preflate-rs](https://github.com/microsoft/preflate-rs) - Library to losslessly re-compress DEFLATE data (zlib, zip, docx, pdf, png, etc)
 - [dmtrKovalenko/fff](https://github.com/dmtrKovalenko/fff) - The fastest and the most accurate file search SDK for AI agents, Neovim, Rust, C,  Python, Bun and NodeJS
 - [RoaringBitmap/roaring-rs](https://github.com/RoaringBitmap/roaring-rs) - A better compressed bitset in Rust
